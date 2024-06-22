@@ -1,3 +1,4 @@
+# Packet Information
 Details about different packet types and their purposes.
 
 ## Packet Sizes and Functions
