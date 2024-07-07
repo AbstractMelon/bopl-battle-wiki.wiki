@@ -6,10 +6,9 @@ Abilities are the main way to battle against opponents. Players may select up to
 
 Abilities can be selected before the match, if the player isn't ready yet, or during the match, if the player has been eliminated or lost the round. The Random ability can be selected to randomize what abilities are equipped each round.
 
-Abilities
----------
+# Abilities
 
-| Name          | Description                                                                                                                                                                                                                                                                                                                                                                                                   |
+<div></div>| Name          | Description                                                                                                                                                                                                                                                                                                                                                                                                   |
 |---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Random        | Picks a random ability every round.                                                                                                                                                                                                                                                                                                                                                                           |
 | Dash          | Activating launches the player towards the aimed direction. Has a few invincibility frames on startup, meaning it can be used to "parry" touch-based explosives or attacks.                                                                                                                                                                                                                                 |
